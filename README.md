@@ -168,6 +168,3 @@ VITE_API_URL=http://localhost:8000/api
 - **Frontend**: Deployed on Lovable
 - **API Docs**: Available at `/api/documentation` (Swagger)
 
-## 📝 License
-
-MIT License - feel free to use this for learning and development.
